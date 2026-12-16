@@ -422,43 +422,6 @@ Use **Kernel > Restart Kernel and Run All Cells**.
 All assertions should pass, and the null-space figure
 should be generated.
 
-## 11. Connections to Other Experiments
-
-### Experiment 4: Sensor Correlation
-
-Identified strongly correlated sensor pairs and
-investigated redundancy using correlation matrices.
-
-### Experiment 8: PCA for Engine Health Monitoring
-
-Investigated eigenvalues, eigenvectors and principal
-components of the FD001 sensor matrix.
-
-### Experiment 9: Regression
-
-Near-linear dependence can make regression coefficient
-estimates sensitive to measurement noise.
-
-### Experiment 12: RUL Prediction
-
-Sensor selection and dimensionality reduction can support
-remaining useful life prediction.
-
-## 12. Project Status
-
-- [x] Project structure created
-- [x] Python environment verified
-- [x] Dependencies installed
-- [x] FD001 dataset copied and checksum verified
-- [x] Initial Git checkpoint
-- [x] Notebook Blocks 1-10 completed
-- [x] All notebook cells executed successfully
-- [x] Matrix rank and null-space results verified
-- [x] Calibration and conditioning results verified
-- [x] Null-space figure generated
-- [x] Instructor guide prepared separately for private use
-- [ ] Final GitHub commit and release tag
-
 ## 13. Repository
 
 GitHub:
