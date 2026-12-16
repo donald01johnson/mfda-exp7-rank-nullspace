@@ -1,0 +1,18 @@
+# Python environments
+mfda-rank/
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Raw and processed datasets
+data/raw/
+data/processed/
+
+# OS files
+.DS_Store
