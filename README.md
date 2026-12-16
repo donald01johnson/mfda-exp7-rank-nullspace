@@ -422,7 +422,7 @@ Use **Kernel > Restart Kernel and Run All Cells**.
 All assertions should pass, and the null-space figure
 should be generated.
 
-## 13. Repository
+## 11. Repository
 
 GitHub:
 
